@@ -1,5 +1,8 @@
 
 ## Required Hardware:
+### Tools:
+ - "H2" Long Hex Driver
+ - 8mm Hex Wrench
 ### Frame:
  - X12 6mm M3 screws (to hold both frame components together)
    OR X6 6mm M3 AND X6 12mm M3 (if using "blade" landing gears)
