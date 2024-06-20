@@ -1,8 +1,18 @@
-
-![image_2024-06-20_173152105](https://github.com/mikeymascatu/MFPV/assets/166886630/f9d11f15-21ba-4ddc-8add-56c9869800e7)
 #  Expanding the MFPV Platform
 As part of the Modularity of this system, you have ✨expansions✨. These add-ons are what make this system special. There's one for every purpose. There's a particular use you need? Add it yourself!
 
-### Some things to Note: 
-The Modular connector, the special connector that makes this all happen is not standard.
- - [image](https://github.com/mikeymascatu/MFPV/assets/166886630/9b3d32eb-830d-4e6e-97f8-2a0dff4fe69f)
+## Note:
+There are 2 expansion systems used on the MPV Platform:
+- The MFPV Connector
+- The Frame
+
+## The MFPV Connector:
+- The MFPV connector (also called the Modular Connector), the special connector that makes this all happen is not standard.
+ * [image](https://github.com/mikeymascatu/MFPV/assets/166886630/9b3d32eb-830d-4e6e-97f8-2a0dff4fe69f)
+- The connector is designed to flex so keep a width of 20.5mm for your Male connector. 
+- Make the front of your connector angled at 45 Degrees to allow for easy installation. 
+### Terminology
+- The Modular Connector that is on the drone is the Male Connector
+- The Modular Connector that is on the accessory is the Female Connector
+
+## The Frame
