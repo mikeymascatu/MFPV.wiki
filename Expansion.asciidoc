@@ -1,5 +1,6 @@
 #  Expanding the MFPV Platform
-As part of the Modularity of this system, you have ✨expansions✨. These add-ons are what make this system special. There's one for every purpose. There's a particular use you need? Add it yourself!
+
+As part of the modularity of this system, you have ✨expansions✨. These add-ons are what make this system special. There's one for every purpose. There's a particular use you need? Add it yourself!
 
 ## Note:
 There are 2 expansion systems used on the MPV Platform:
