@@ -28,6 +28,7 @@ There are 2 expansion systems used on the MPV Platform:
 ## Publishing Expansions:
 
 Feel free to either make a fork and do a PR or use a dedicated repo. This system is fully free-to-use. Feel free to credit as "an expansion to mikeymascatu's MFPV system" or any other way. Not required but I would appreciate it. Don't care about naming. The preferred naming scheme would be MFPV-[function] like so: 
+
  - MFPV-RX 
  - MFPV-Delivery
  - MFPV-GPS
