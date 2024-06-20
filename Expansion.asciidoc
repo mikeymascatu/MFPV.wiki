@@ -1,0 +1,6 @@
+#  Expanding the MFPV Platform
+As part of the Modularity of this system, you have ✨expansions✨. These add-ons are what make this system special. There's one for every purpose. There's a particular use you need? Add it yourself!
+
+### Some things to Note: 
+The Modular connector, the special connector that makes this all happen is not standard.
+ - ![image](https://github.com/mikeymascatu/MFPV/assets/166886630/42deec8c-37f3-478a-b692-6179f0f4f634)
