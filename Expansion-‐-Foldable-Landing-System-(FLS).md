@@ -14,3 +14,4 @@ B Part V4.2 has 2 sides (R and L) The cutouts should be assembled facing up and 
 ## Assembly 
 - [image](https://github.com/mikeymascatu/MFPV/assets/166886630/2eb8a99b-340c-4162-b509-b067fed05de6)
 Follow this to assemble the leg assembly on both sides.
+- Install the modules using the Assembly guide
