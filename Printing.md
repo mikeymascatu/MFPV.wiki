@@ -1,7 +1,7 @@
 # Printing 
  - YOU MUST USE AN ADVANCED FILAMENT FOR THE B FRAME. PLA causes MANY ISSUES WITH FLIGHT. Currently testing ABS-CF but PA-CF or PC may be better options. You can use PLA on the other components though.
- - An enclosure is recommended for at least the B and A frame.
- - You can also use this model for CNCing Carbon fiber for best results.
+ - An enclosure is recommended for printing at least the B and A frame.
+ - You can also use this model for CNC-ing Carbon fiber for best results.
  - This is part of high-school engineering project so this isn't a optimal design at all. 
  - Use the 0.2 strength/structural setting in PrusaSlicer (and its forks) or whatever slicer you're using (>25% infill, 6 walls).
  - This is considered a “All in one” frame so breaking an arm does require an entire reprint and reinstallation of the B frame.
