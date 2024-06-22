@@ -11,6 +11,8 @@ Landing system for MPV. This system allows for easy transport. The system uses s
 
 B Part V4.2 has 2 sides (R and L) The cutouts should be assembled facing up and installed facing down
 
+The printing instructions follow that of the main MFPV guide.
+
 ## Assembly 
 ![image](https://github.com/mikeymascatu/MFPV/assets/166886630/2eb8a99b-340c-4162-b509-b067fed05de6)
 
