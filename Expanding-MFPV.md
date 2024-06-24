@@ -10,7 +10,7 @@ There are 2 expansion systems used on the MPV Platform:
 
 ## The MFPV Connector:
 
-[image](https://github.com/mikeymascatu/MFPV/assets/166886630/4f56ced4-cfef-4f03-b6f7-4c61b7e9b65b)
+![image](https://github.com/mikeymascatu/MFPV/assets/166886630/4f56ced4-cfef-4f03-b6f7-4c61b7e9b65b)
 
 - The MFPV connector (also called the Modular Connector or MFPVC), the special connector that makes this all happen is not standard. 
 - The connector is designed to flex so keep a width of 20.5mm for your male connector. 
