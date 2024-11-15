@@ -15,7 +15,7 @@ Use the models provided on the Repo. Follow [printing instructions on the Adafru
  - M3 Hex Nut
  - SG90 Micro Servo 
  - SG90 Micro Servo Horn
- - A method to remotely control the servo (MFPV-X8R or MFPV-WiFi)
+ - A method to remotely control the servo (MFPV-X8R or MFPV-PiFli)
 
 ## Assembly
 
