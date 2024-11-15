@@ -1,5 +1,6 @@
 # Printing 
  - YOU MUST USE AN ADVANCED FILAMENT FOR THE B FRAME. PLA causes MANY ISSUES WITH FLIGHT. Currently testing ABS-CF but PA-CF or PC may be better options. You can use PLA on the other components though.
+ - **Update: Use ABS or PA (Nylon) on the propeller guards, motor temperatures are too high for PLA.**
  - An enclosure is recommended for printing at least the B and A frame.
  - You can also use this model for CNC-ing Carbon fiber for best results.
  - This is part of high-school engineering project so this isn't a optimal design at all. 
